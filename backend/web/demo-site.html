@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кухни «Дубрава» — кухни на заказ в Вологде (демо-сайт с чатом OmniDesk)</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#1d1a16;background:#faf7f2}
+.demo-bar{background:#14152b;color:#c9cbe3;font-size:13px;text-align:center;padding:8px 12px}
+.demo-bar a{color:#a5b4fc}
+header{display:flex;align-items:center;gap:20px;max-width:1140px;margin:0 auto;padding:18px 20px}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.3px;color:#3b2f22}
+.logo span{color:#a0763f}
+nav{margin-left:auto;display:flex;gap:22px;font-size:14.5px}
+nav a{color:#4a4037;text-decoration:none}
+.tel{font-weight:700;color:#3b2f22;text-decoration:none}
+.hero{max-width:1140px;margin:0 auto;padding:40px 20px 60px;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+h1{font-size:clamp(32px,4.6vw,52px);line-height:1.08;letter-spacing:-1.2px;margin:0 0 18px}
+.lead{font-size:18px;color:#5b5147;margin:0 0 26px;max-width:520px}
+.btn{display:inline-block;background:#a0763f;color:#fff;padding:14px 24px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn.s{background:transparent;color:#3b2f22;border:2px solid #d8c9b2;margin-left:8px}
+.pic{aspect-ratio:4/3.3;border-radius:24px;background:
+ linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.08)),
+ linear-gradient(90deg,#efe6d8 0 100%);position:relative;overflow:hidden;box-shadow:0 30px 60px rgba(59,47,34,.18)}
+.pic .wall{position:absolute;left:8%;right:8%;top:10%;height:26%;display:flex;gap:2%}
+.pic .wall i{flex:1;background:#fbf8f3;border-radius:6px;box-shadow:inset 0 0 0 2px #e4d8c6}
+.pic .top{position:absolute;left:5%;right:5%;top:58%;height:4%;background:#6b4f33;border-radius:3px}
+.pic .base{position:absolute;left:6%;right:6%;top:62%;height:26%;display:flex;gap:1.5%}
+.pic .base i{flex:1;background:#fdfbf7;border-radius:5px;box-shadow:inset 0 0 0 2px #e4d8c6;position:relative}
+.pic .base i::after{content:"";position:absolute;left:30%;right:30%;top:12%;height:3px;border-radius:2px;background:#b89a72}
+.pic .hood{position:absolute;left:44%;width:12%;top:36%;height:14%;background:#d9d2c7;clip-path:polygon(25% 0,75% 0,100% 100%,0 100%)}
+.pic .plant{position:absolute;right:12%;top:50%;width:6%;height:8%;background:#7a9a5e;border-radius:50% 50% 10% 10%}
+.adv{max-width:1140px;margin:0 auto;padding:0 20px 60px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.adv div{background:#fff;border-radius:16px;padding:20px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.adv b{display:block;font-size:26px;color:#a0763f;letter-spacing:-.5px}
+.prices{max-width:1140px;margin:0 auto;padding:0 20px 80px}
+.prices h2{font-size:32px;letter-spacing:-.6px;margin:0 0 20px}
+.pr{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pr div{background:#fff;border-radius:18px;padding:24px;border:1px solid #eee3d3}
+.pr b{font-size:22px;display:block;margin:6px 0}
+.pr small{color:#7d7266}
+.hint{position:fixed;right:96px;bottom:34px;background:#fff;border-radius:14px;padding:10px 14px;box-shadow:0 10px 30px rgba(0,0,0,.12);font-size:14px;max-width:240px;animation:pop .5s 1.2s both}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+footer{text-align:center;color:#8a7f73;font-size:13px;padding:30px 20px 90px}
+@media (max-width:860px){.hero{grid-template-columns:1fr}nav{display:none}.adv{grid-template-columns:1fr 1fr}.pr{grid-template-columns:1fr}.hint{display:none}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Это демо-сайт: чат в правом нижнем углу подключён к OmniDesk. Сообщения сразу появляются во <a href="/#/inbox" target="_blank" rel="noopener">входящих</a>.</div>
+<header>
+  <div class="logo">Кухни <span>«Дубрава»</span></div>
+  <nav><a href="#">Каталог</a><a href="#">Материалы</a><a href="#">Рассрочка</a><a href="#">Контакты</a></nav>
+  <span class="tel">Вологда, ул. Ленинградская, 71</span>
+</header>
+<section class="hero">
+  <div>
+    <h1>Кухни на заказ по вашим размерам</h1>
+    <p class="lead">Собственное производство в Вологде. Бесплатный замер с образцами, 3D-проект при вас в салоне, изготовление за 25–35 рабочих дней, гарантия 5 лет.</p>
+    <a class="btn" href="#" onclick="document.querySelector('.odw-btn').click();return false">Рассчитать стоимость</a><a class="btn s" href="#" onclick="document.querySelector('.odw-btn').click();return false">Записаться на замер</a>
+  </div>
+  <div class="pic" aria-hidden="true"><div class="wall"><i></i><i></i><i></i><i></i></div><div class="hood"></div><div class="plant"></div><div class="top"></div><div class="base"><i></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+<section class="adv">
+  <div><b>25–35 дней</b>изготовление, монтаж за 1 день</div>
+  <div><b>5 лет</b>гарантия на корпуса, фасады и монтаж</div>
+  <div><b>0%</b>рассрочка на 6 месяцев</div>
+  <div><b>9 кухонь</b>в шоуруме на Ленинградской, 71</div>
+</section>
+<section class="prices">
+  <h2>Цены за погонный метр</h2>
+  <div class="pr">
+    <div><small>Эконом</small><b>от 28 000 ₽</b>Фасады ПВХ, 40 цветов</div>
+    <div><small>Стандарт</small><b>от 42 000 ₽</b>МДФ в эмали, пластик</div>
+    <div><small>Премиум</small><b>от 65 000 ₽</b>Шпон и массив дуба</div>
+  </div>
+</section>
+<div class="hint">Спросите в чате, сколько будет стоить ваша кухня: ответим за секунды</div>
+<footer>Демо-проект OmniDesk. Компания, адрес и цены вымышлены.</footer>
+<script src="/widget.js" data-title="Кухни «Дубрава»" data-color="#a0763f" async></script>
+<script>document.addEventListener("click",function(e){if(e.target.closest(".odw-btn")||e.target.closest(".btn")){var h=document.querySelector(".hint");if(h)h.remove();}});</script>
+</body>
+</html>
